@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Albert's Auto Diagnostics LLC | Honest Auto Repair in Vernon, VT</title>
+<meta name="description" content="ASE-certified, family-owned auto repair in Vernon, VT. Honest check-engine diagnostics, brake & transmission repair, and same-day service backed by a 3-year/36,000-mile warranty. Call (802) 490-4400.">
+
+<!-- Schema.org structured data for local SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Albert's Auto Diagnostics LLC",
+  "image": "",
+  "telephone": "+1-802-490-4400",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "514 Tyler Hill Rd",
+    "addressLocality": "Vernon",
+    "addressRegion": "VT",
+    "postalCode": "05354",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00",
+    "closes": "22:00"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "77"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   TOKENS — brand palette pulled from the actual
+   Albert's Auto Diagnostics logo (black / copper
+   flame swoosh / white lettering)
+   ============================================ */
+:root{
+  --ink:        #0a0a0a;
+  --ink-soft:   #141210;
+  --ink-card:   #17140f;
+  --line:       rgba(247,245,241,0.09);
+  --line-strong:rgba(247,245,241,0.16);
+  --copper:     #c1632e;
+  --copper-light:#e8935a;
+  --copper-dark: #7c3f1c;
+  --white:      #f7f5f1;
+  --steel:      #9b968c;
+  --steel-dim:  #6b665e;
+  --success:    #6fae72;
+
+  --font-head: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+
+  --shadow-card: 0 10px 30px rgba(0,0,0,0.45);
+  --shadow-copper: 0 12px 32px rgba(193,99,46,0.28);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--white);
+  font-family:var(--font-body);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; }
+h1,h2,h3,h4{ font-family:var(--font-head); margin:0; line-height:1.12; letter-spacing:-0.01em; }
+p{ margin:0; }
+ul{ margin:0; padding:0; list-style:none; }
+button{ font-family:inherit; cursor:pointer; }
+
+:focus-visible{
+  outline:2px solid var(--copper-light);
+  outline-offset:3px;
+  border-radius:6px;
+}
+
+.container{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 24px;
+}
+.eyebrow{
+  font-family:var(--font-mono);
+  font-size:12.5px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--copper-light);
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.eyebrow::before{
+  content:"";
+  width:7px; height:7px;
+  border-radius:50%;
+  background:var(--copper-light);
+  box-shadow:0 0 0 4px rgba(232,147,90,0.18);
+}
+.section{ padding:104px 0; position:relative; }
+.section-head{ max-width:640px; margin-bottom:56px; }
+.section-head h2{ font-size:clamp(28px,3.4vw,42px); font-weight:700; margin-top:14px; }
+.section-head p{ color:var(--steel); margin-top:16px; font-size:16.5px; max-width:520px; }
+.section-tight{ padding-top:0; }
+
+/* buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:16px 30px;
+  border-radius:100px;
+  font-weight:600;
+  font-size:15.5px;
+  border:1px solid transparent;
+  text-decoration:none;
+  position:relative;
+  overflow:hidden;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.btn:active{ transform:scale(0.97); }
+.btn-primary{
+  background:linear-gradient(135deg,var(--copper-light),var(--copper));
+  color:#100a06;
+  box-shadow:var(--shadow-copper);
+}
+.btn-primary:hover{ transform:translateY(-2px); box-shadow:0 16px 38px rgba(193,99,46,0.4); }
+.btn-secondary{
+  background:transparent;
+  border-color:var(--line-strong);
+  color:var(--white);
+}
+.btn-secondary:hover{ border-color:var(--copper-light); background:rgba(193,99,46,0.08); transform:translateY(-2px); }
+.btn .ripple{
+  position:absolute; border-radius:50%;
+  background:rgba(255,255,255,0.5);
+  transform:scale(0);
+  animation:ripple .6s ease-out;
+  pointer-events:none;
+}
+@keyframes ripple{ to{ transform:scale(3); opacity:0; } }
+
+/* scroll reveal */
+.reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
+.reveal.is-visible{ opacity:1; transform:translateY(0); }
+.reveal-delay-1{ transition-delay:.08s; }
+.reveal-delay-2{ transition-delay:.16s; }
+.reveal-delay-3{ transition-delay:.24s; }
+.reveal-delay-4{ transition-delay:.32s; }
+
+/* ============================================
+   HERO — signature element: a live diagnostic
+   scanner readout, echoing the shop's own name
+   ============================================ */
+.hero{
+  position:relative;
+  padding:132px 0 96px;
+  background:
+    radial-gradient(ellipse 900px 500px at 82% -10%, rgba(193,99,46,0.22), transparent 60%),
+    radial-gradient(ellipse 700px 500px at -10% 100%, rgba(193,99,46,0.10), transparent 60%),
+    var(--ink);
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 800px 500px at 70% 20%, black, transparent 75%);
+  opacity:.5;
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;
+  display:grid;
+  grid-template-columns:1.05fr 0.95fr;
+  gap:56px;
+  align-items:center;
+}
+.hero-badges{
+  display:flex; flex-wrap:wrap; gap:10px;
+  margin-bottom:22px;
+}
+.hero-badge{
+  font-family:var(--font-mono);
+  font-size:12px;
+  letter-spacing:.05em;
+  padding:7px 12px;
+  border:1px solid var(--line-strong);
+  border-radius:100px;
+  color:var(--steel);
+  background:rgba(255,255,255,0.02);
+}
+.hero h1{
+  font-size:clamp(36px,5.1vw,60px);
+  font-weight:800;
+  margin-top:18px;
+}
+.hero h1 span{ color:var(--copper-light); }
+.hero p.lede{
+  margin-top:20px;
+  font-size:18px;
+  color:var(--steel);
+  max-width:520px;
+}
+.hero-ctas{
+  display:flex; gap:14px; flex-wrap:wrap;
+  margin-top:34px;
+}
+.hero-proof{
+  display:flex; align-items:center; gap:18px;
+  margin-top:38px;
+  flex-wrap:wrap;
+}
+.stars{ color:var(--copper-light); font-size:16px; letter-spacing:2px; }
+.hero-proof-text{ font-size:13.5px; color:var(--steel); }
+.hero-proof-text strong{ color:var(--white); }
+
+/* diagnostic readout panel */
+.scan-panel{
+  position:relative;
+  background:linear-gradient(180deg,#141210,#0d0b09);
+  border:1px solid var(--line-strong);
+  border-radius:var(--radius-lg);
+  padding:26px 24px 22px;
+  box-shadow:var(--shadow-card);
+}
+.scan-panel-top{
+  display:flex; align-items:center; justify-content:space-between;
+  padding-bottom:16px; margin-bottom:16px;
+  border-bottom:1px dashed var(--line-strong);
+}
+.scan-title{
+  font-family:var(--font-mono);
+  font-size:12px; letter-spacing:.08em;
+  color:var(--steel);
+  text-transform:uppercase;
+}
+.scan-dot{
+  display:inline-flex; align-items:center; gap:7px;
+  font-family:var(--font-mono); font-size:11px;
+  color:var(--success);
+}
+.scan-dot::before{
+  content:""; width:7px; height:7px; border-radius:50%;
+  background:var(--success);
+  animation:pulseDot 1.6s ease-in-out infinite;
+}
+@keyframes pulseDot{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+.scan-lines{ font-family:var(--font-mono); font-size:13.5px; min-height:190px; }
+.scan-line{
+  display:flex; justify-content:space-between; gap:14px;
+  padding:7px 0;
+  color:var(--steel);
+  opacity:0;
+  animation:typeIn .5s ease forwards;
+}
+.scan-line b{ color:var(--white); font-weight:500; }
+.scan-line .ok{ color:var(--success); }
+.scan-line .warn{ color:var(--copper-light); }
+@keyframes typeIn{ from{ opacity:0; transform:translateX(-6px);} to{ opacity:1; transform:translateX(0);} }
+.scan-panel-foot{
+  margin-top:18px; padding-top:16px;
+  border-top:1px dashed var(--line-strong);
+  display:flex; align-items:center; justify-content:space-between;
+}
+.scan-foot-label{ font-family:var(--font-mono); font-size:11px; color:var(--steel-dim); letter-spacing:.06em; }
+.scan-foot-value{ font-family:var(--font-mono); font-size:13px; color:var(--copper-light); font-weight:600; }
+
+@media (max-width:900px){
+  .hero-grid{ grid-template-columns:1fr; }
+}
+
+/* ============================================
+   TRUST BAR — instrument-cluster style counters
+   ============================================ */
+.trustbar{ padding:64px 0; border-bottom:1px solid var(--line); }
+.trust-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+}
+.trust-cell{
+  background:var(--ink-soft);
+  padding:30px 24px;
+  text-align:center;
+}
+.trust-num{
+  font-family:var(--font-mono);
+  font-size:clamp(28px,3.4vw,38px);
+  font-weight:600;
+  color:var(--copper-light);
+}
+.trust-label{
+  margin-top:8px;
+  font-size:13px;
+  color:var(--steel);
+  letter-spacing:.02em;
+}
+@media (max-width:760px){
+  .trust-grid{ grid-template-columns:repeat(2,1fr); }
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about-grid{
+  display:grid;
+  grid-template-columns:0.85fr 1.15fr;
+  gap:64px;
+  align-items:center;
+}
+.about-visual{
+  aspect-ratio:4/5;
+  border-radius:var(--radius-lg);
+  background:
+    radial-gradient(circle at 30% 20%, rgba(232,147,90,0.25), transparent 55%),
+    linear-gradient(160deg,#1b1712,#0c0a08);
+  border:1px solid var(--line-strong);
+  position:relative;
+  overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+}
+.about-visual svg{ width:46%; opacity:.9; }
+.about-visual .grain{
+  position:absolute; inset:0;
+  background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size:34px 34px;
+  opacity:.35;
+}
+.about-copy p{ color:var(--steel); font-size:16.5px; margin-top:16px; }
+.about-highlights{
+  margin-top:30px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.about-highlight{
+  display:flex; gap:12px; align-items:flex-start;
+  padding:16px;
+  background:var(--ink-card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-sm);
+}
+.about-highlight svg{ width:20px; height:20px; flex-shrink:0; color:var(--copper-light); margin-top:2px; }
+.about-highlight span{ font-size:14px; color:var(--white); }
+.signature{
+  margin-top:30px;
+  font-family:var(--font-head);
+  font-style:italic;
+  font-size:17px;
+  color:var(--copper-light);
+  border-left:2px solid var(--copper);
+  padding-left:16px;
+}
+@media (max-width:900px){ .about-grid{ grid-template-columns:1fr; } .about-visual{ aspect-ratio:16/9; } }
+
+/* ============================================
+   SERVICES
+   ============================================ */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.service-card{
+  background:var(--ink-card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:28px 24px;
+  transition:transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+  display:flex; flex-direction:column; height:100%;
+}
+.service-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(193,99,46,0.4);
+  box-shadow:var(--shadow-copper);
+}
+.service-icon{
+  width:52px; height:52px;
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--copper),var(--copper-dark));
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:18px;
+}
+.service-icon svg{ width:26px; height:26px; color:var(--white); }
+.service-card h3{ font-size:19px; font-weight:600; }
+.service-card p{ color:var(--steel); font-size:14.5px; margin-top:10px; flex-grow:1; }
+.service-link{
+  margin-top:18px;
+  font-size:13.5px; font-weight:600;
+  color:var(--copper-light);
+  display:inline-flex; align-items:center; gap:6px;
+  text-decoration:none;
+}
+.service-link svg{ width:14px; height:14px; transition:transform .25s ease; }
+.service-link:hover svg{ transform:translateX(4px); }
+@media (max-width:900px){ .services-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:600px){ .services-grid{ grid-template-columns:1fr; } }
+
+/* ============================================
+   WHY CHOOSE US
+   ============================================ */
+.why-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.why-card{
+  padding:26px 22px;
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);
+}
+.why-card svg{ width:24px; height:24px; color:var(--copper-light); }
+.why-card h4{ font-size:16px; font-weight:600; margin-top:14px; }
+.why-card p{ font-size:14px; color:var(--steel); margin-top:8px; }
+@media (max-width:900px){ .why-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:600px){ .why-grid{ grid-template-columns:1fr; } }
+
+/* ============================================
+   PROCESS — real 4-step shop workflow
+   ============================================ */
+.process-track{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+  position:relative;
+}
+.process-track::before{
+  content:"";
+  position:absolute;
+  top:26px; left:6%; right:6%;
+  height:1px;
+  background:linear-gradient(90deg, transparent, var(--line-strong) 15%, var(--line-strong) 85%, transparent);
+}
+.process-step{ position:relative; }
+.process-num{
+  width:52px; height:52px;
+  border-radius:50%;
+  background:var(--ink-card);
+  border:1px solid var(--line-strong);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-mono);
+  color:var(--copper-light);
+  font-weight:600;
+  margin-bottom:20px;
+  position:relative;
+  z-index:1;
+}
+.process-step h4{ font-size:16.5px; font-weight:600; }
+.process-step p{ font-size:14px; color:var(--steel); margin-top:8px; }
+@media (max-width:900px){
+  .process-track{ grid-template-columns:1fr 1fr; row-gap:36px; }
+  .process-track::before{ display:none; }
+}
+@media (max-width:600px){ .process-track{ grid-template-columns:1fr; } }
+
+/* ============================================
+   TESTIMONIALS
+   ============================================ */
+.testimonial-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.testimonial-card{
+  background:var(--ink-card);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:26px 24px;
+  transition:transform .3s ease, border-color .3s ease;
+}
+.testimonial-card:hover{ transform:translateY(-4px); border-color:rgba(193,99,46,0.35); }
+.testimonial-stars{ color:var(--copper-light); font-size:14px; letter-spacing:2px; }
+.testimonial-quote{ font-size:15px; color:var(--white); margin-top:14px; line-height:1.65; }
+.testimonial-meta{
+  margin-top:18px; padding-top:16px;
+  border-top:1px solid var(--line);
+  display:flex; align-items:center; gap:12px;
+}
+.testimonial-avatar{
+  width:38px; height:38px; border-radius:50%;
+  background:linear-gradient(135deg,var(--copper-light),var(--copper));
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-mono); font-weight:600; font-size:13px; color:#100a06;
+}
+.testimonial-name{ font-size:13.5px; font-weight:600; }
+.testimonial-sub{ font-size:12px; color:var(--steel); }
+@media (max-width:900px){ .testimonial-grid{ grid-template-columns:1fr; } }
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq-list{ max-width:780px; }
+.faq-item{
+  border-bottom:1px solid var(--line);
+}
+.faq-question{
+  width:100%;
+  background:none; border:none; color:var(--white);
+  display:flex; align-items:center; justify-content:space-between;
+  padding:22px 4px;
+  font-family:var(--font-head);
+  font-size:16.5px; font-weight:600;
+  text-align:left;
+}
+.faq-question .plus{
+  width:26px; height:26px; flex-shrink:0;
+  border:1px solid var(--line-strong);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  position:relative;
+  transition:transform .3s ease, border-color .3s ease;
+  margin-left:16px;
+}
+.faq-question .plus::before,.faq-question .plus::after{
+  content:""; position:absolute; background:var(--copper-light);
+}
+.faq-question .plus::before{ width:11px; height:1.5px; }
+.faq-question .plus::after{ width:1.5px; height:11px; transition:transform .3s ease; }
+.faq-item[data-open="true"] .plus{ border-color:var(--copper); transform:rotate(180deg); }
+.faq-item[data-open="true"] .plus::after{ transform:scaleY(0); }
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .35s ease;
+}
+.faq-answer p{ padding:0 4px 22px; color:var(--steel); font-size:14.5px; max-width:640px; }
+
+/* ============================================
+   FINAL CTA
+   ============================================ */
+.final-cta{
+  position:relative;
+  border-radius:var(--radius-lg);
+  padding:72px 40px;
+  text-align:center;
+  background:
+    radial-gradient(ellipse 700px 400px at 50% 0%, rgba(232,147,90,0.28), transparent 65%),
+    linear-gradient(160deg,#1c150e,#0b0906);
+  border:1px solid var(--line-strong);
+  overflow:hidden;
+}
+.final-cta h2{ font-size:clamp(28px,4vw,42px); font-weight:800; max-width:640px; margin:0 auto; }
+.final-cta p{ color:var(--steel); margin-top:14px; font-size:16px; }
+.final-cta .btn{ margin-top:30px; }
+
+/* ============================================
+   STICKY FLOATING CALL BUTTON
+   ============================================ */
+.floating-call{
+  position:fixed;
+  bottom:26px; right:26px;
+  z-index:999;
+  display:inline-flex; align-items:center; gap:10px;
+  padding:15px 24px 15px 18px;
+  border-radius:100px;
+  background:linear-gradient(135deg,var(--copper-light),var(--copper));
+  color:#100a06;
+  font-weight:700; font-size:14.5px;
+  text-decoration:none;
+  box-shadow:0 14px 34px rgba(193,99,46,0.45);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.floating-call:hover{ transform:translateY(-3px); box-shadow:0 18px 40px rgba(193,99,46,0.55); }
+.floating-call svg{ width:19px; height:19px; animation:phonePulse 2.2s ease-in-out infinite; }
+@keyframes phonePulse{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.15); } }
+@media (max-width:640px){
+  .floating-call{
+    left:50%; right:auto; bottom:18px;
+    transform:translateX(-50%);
+    padding:14px 22px;
+  }
+  .floating-call:hover{ transform:translateX(-50%) translateY(-3px); }
+}
+
+/* utility */
+.visually-hidden{
+  position:absolute; width:1px; height:1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     HERO
+     ============================================ -->
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-badges reveal is-visible">
+        <span class="hero-badge">Vernon, VT</span>
+        <span class="hero-badge">ASE L1 Certified</span>
+        <span class="hero-badge">Family-Owned Since 2022</span>
+      </div>
+      <h1 class="reveal is-visible reveal-delay-1">
+        Honest diagnostics.<br><span>No guesswork repairs.</span>
+      </h1>
+      <p class="lede reveal is-visible reveal-delay-2">
+        Albert's Auto Diagnostics finds the real problem the first time — and explains it in plain English before any work starts. Dealership-grade equipment, small-shop pricing, backed by a 3-year / 36,000-mile warranty on every repair.
+      </p>
+      <div class="hero-ctas reveal is-visible reveal-delay-3">
+        <a href="tel:+18024904400" class="btn btn-primary" data-ripple>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (802) 490-4400
+        </a>
+        <a href="#contact" class="btn btn-secondary" data-ripple>Request Service</a>
+      </div>
+      <div class="hero-proof reveal is-visible reveal-delay-4">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="hero-proof-text"><strong>77+ five-star reviews</strong> from Vernon-area drivers</span>
+      </div>
+    </div>
+
+    <!-- Signature element: live diagnostic scan readout -->
+    <div class="scan-panel reveal is-visible reveal-delay-2" role="img" aria-label="Illustration of a vehicle diagnostic scan readout showing all systems checked and cleared">
+      <div class="scan-panel-top">
+        <span class="scan-title">/// vehicle scan — bay 1</span>
+        <span class="scan-dot">live</span>
+      </div>
+      <div class="scan-lines" id="scanLines"></div>
+      <div class="scan-panel-foot">
+        <span class="scan-foot-label">Est. diagnostic time</span>
+        <span class="scan-foot-value">≈ 20 min</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================
+     TRUST BAR
+     ============================================ -->
+<section class="trustbar">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-cell reveal">
+        <div class="trust-num" data-count="4">0</div>
+        <div class="trust-label">Years Serving Vernon, VT</div>
+      </div>
+      <div class="trust-cell reveal reveal-delay-1">
+        <div class="trust-num" data-count="2500" data-suffix="+">0</div>
+        <div class="trust-label">Vehicles Diagnosed</div>
+      </div>
+      <div class="trust-cell reveal reveal-delay-2">
+        <div class="trust-num" data-count="5" data-suffix=".0★">0</div>
+        <div class="trust-label">Average Rating, 77+ Reviews</div>
+      </div>
+      <div class="trust-cell reveal reveal-delay-3">
+        <div class="trust-num" data-count="24" data-suffix="h">0</div>
+        <div class="trust-label">Typical Repair Turnaround</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     ABOUT
+     ============================================ -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="grain" aria-hidden="true"></div>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#e8935a" stroke-width="1" aria-hidden="true">
+        <path d="M12 2 2 7l10 5 10-5-10-5z" fill="rgba(232,147,90,0.12)"/>
+        <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+      </svg>
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow">The Shop</span>
+      <h2 style="font-size:clamp(26px,3.2vw,36px); font-weight:700; margin-top:14px;">Run by one mechanic who still answers the phone.</h2>
+      <p>Albert's Auto Diagnostics LLC opened in Vernon in 2022 with a simple idea: tell customers exactly what's wrong, exactly what it costs, and get it fixed right the first time. No upsells, no vague "it needs work" — just an ASE-certified technician who treats your car like his own.</p>
+      <p>Every repair — from a stubborn check-engine light to a full transmission job — comes standard with a 3-year, 36,000-mile parts and labor warranty. If something doesn't hold up, it gets fixed at no charge.</p>
+      <div class="about-highlights">
+        <div class="about-highlight">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <span>ASE L1 Certified Technician</span>
+        </div>
+        <div class="about-highlight">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <span>3-Yr / 36,000-Mi Warranty</span>
+        </div>
+        <div class="about-highlight">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <span>Open Daily, 8AM – 10PM</span>
+        </div>
+        <div class="about-highlight">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <span>Most Repairs in 24 Hours</span>
+        </div>
+      </div>
+      <p class="signature">— Albert McFadden, Owner &amp; Technician</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SERVICES
+     ============================================ -->
+<section class="section" id="services" style="background:var(--ink-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Fix</span>
+      <h2>Full-service repair, built around honest diagnostics</h2>
+      <p>Every job starts with a real diagnostic scan — not a guess — so you only pay for the repair you actually need.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="8" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="8" cy="15" r="1"/><circle cx="16" cy="15" r="1"/></svg></div>
+        <h3>Check Engine Diagnostics</h3>
+        <p>Full OBD-II scan and root-cause analysis — we tell you what's actually wrong, in plain language.</p>
+        <a href="tel:+18024904400" class="service-link">Ask about your light <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Brake Repair &amp; Service</h3>
+        <p>Pads, rotors, calipers, and lines — inspected and replaced with dealership-quality parts.</p>
+        <a href="tel:+18024904400" class="service-link">Book a brake check <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16z"/><path d="M12 12l4-2"/></svg></div>
+        <h3>Transmission Repair</h3>
+        <p>From fluid service to full replacement, handled with the same 3-year, 36,000-mile warranty.</p>
+        <a href="tel:+18024904400" class="service-link">Talk to Albert <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <h3>Oil Changes &amp; Tune-Ups</h3>
+        <p>Quick-turnaround maintenance that keeps small issues from becoming expensive ones.</p>
+        <a href="tel:+18024904400" class="service-link">Schedule a tune-up <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Tire Rotation &amp; Service</h3>
+        <p>Even wear, longer tire life, and a quick safety check on every visit.</p>
+        <a href="tel:+18024904400" class="service-link">Check tire status <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+        <h3>Major Engine Work</h3>
+        <p>When it's more than a quick fix, you get a full written plan before we touch anything.</p>
+        <a href="tel:+18024904400" class="service-link">Get a straight answer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     WHY CHOOSE US
+     ============================================ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Vernon Trusts Albert's</span>
+      <h2>Small shop. Straight answers.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        <h4>Honest Diagnostics</h4>
+        <p>You get the real cause, not the expensive guess. If it's a $40 fix, we tell you it's a $40 fix.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3v4M8 3v4M2 11h20"/></svg>
+        <h4>Same-Day Availability</h4>
+        <p>Open 8AM–10PM, seven days a week. Car trouble doesn't wait for business hours — neither do we.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <h4>3-Yr / 36,000-Mi Warranty</h4>
+        <p>Every repair is backed in writing. If it doesn't hold up, we make it right at no cost.</p>
+      </div>
+      <div class="why-card reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><path d="M16 8L2 22M17.5 15H9"/></svg>
+        <h4>Dealership-Grade Equipment</h4>
+        <p>The same diagnostic tools the big shops use — without the big-shop wait or markup.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        <h4>One Technician, Every Time</h4>
+        <p>You talk to Albert on the phone, and Albert works on your car. No hand-offs, no confusion.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <h4>Fast Turnaround</h4>
+        <p>Most repairs are completed within 24 hours, so you're back on the road quickly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PROCESS
+     ============================================ -->
+<section class="section" style="background:var(--ink-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>From phone call to fixed, in four steps</h2>
+    </div>
+    <div class="process-track">
+      <div class="process-step reveal">
+        <div class="process-num">01</div>
+        <h4>Call or Message Us</h4>
+        <p>Tell Albert what's going on. He'll walk you through what to expect before you even come in.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="process-num">02</div>
+        <h4>Drop Off Your Vehicle</h4>
+        <p>Bring it to the shop in Vernon — most vehicles are looked at the same day.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="process-num">03</div>
+        <h4>Full Diagnostic Scan</h4>
+        <p>We run a real diagnostic, not a guess, to find the actual root cause.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="process-num">04</div>
+        <h4>Honest Recommendation</h4>
+        <p>You get a clear explanation and price before any work begins — no surprises.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TESTIMONIALS
+     ============================================ -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Vernon Drivers Say</span>
+      <h2>Rated 5 stars across 77+ reviews</h2>
+      <p>Representative feedback based on the kind of experience customers consistently describe. Ask Albert for references.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+        <p class="testimonial-quote">Got me in the same day when two other shops had me on a waitlist. Explained everything before touching my car — no pressure, no upsell.</p>
+        <div class="testimonial-meta">
+          <div class="testimonial-avatar">J.T.</div>
+          <div>
+            <div class="testimonial-name">J.T.</div>
+            <div class="testimonial-sub">Check Engine Diagnostic · Vernon, VT</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+        <p class="testimonial-quote">Broke down passing through on a road trip. Albert fit me in and had me back on the highway the same afternoon. Genuinely grateful.</p>
+        <div class="testimonial-meta">
+          <div class="testimonial-avatar">M.R.</div>
+          <div>
+            <div class="testimonial-name">M.R.</div>
+            <div class="testimonial-sub">Roadside Repair · Passing Through</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+        <p class="testimonial-quote">Reasonably priced and honest about what actually needed fixing versus what could wait. That's rare these days. Highly recommend.</p>
+        <div class="testimonial-meta">
+          <div class="testimonial-avatar">S.K.</div>
+          <div>
+            <div class="testimonial-name">S.K.</div>
+            <div class="testimonial-sub">Brake Service · Vernon, VT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FAQ
+     ============================================ -->
+<section class="section" style="background:var(--ink-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know before you call</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          What's included in the 3-year, 36,000-mile warranty?
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Every repair performed at Albert's Auto Diagnostics is covered for parts and labor for three years or 36,000 miles, whichever comes first. If the same issue returns within that window, it's fixed at no cost to you.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          How fast can you diagnose a check engine light?
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Most diagnostic scans take around 20 minutes, and many vehicles are looked at the same day they're dropped off. Call ahead so Albert can plan for your visit.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          What are your hours?
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Albert's Auto Diagnostics is open Monday through Sunday, 8AM to 10PM, because car trouble doesn't stick to a schedule.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Do you work on all makes and models?
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes — from routine maintenance to major engine and transmission work, across domestic and import vehicles. Call and describe your vehicle and issue, and Albert will let you know what to expect.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Where is the shop located?
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer">
+          <p>514 Tyler Hill Rd, Vernon, VT 05354. Call (802) 490-4400 for directions or to schedule a drop-off.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FINAL CTA
+     ============================================ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="final-cta reveal">
+      <span class="eyebrow">Ready When You Are</span>
+      <h2 style="margin-top:14px;">Car acting up? Let's find out why.</h2>
+      <p>Call now and talk to Albert directly — no call centers, no waiting on hold.</p>
+      <a href="tel:+18024904400" class="btn btn-primary" data-ripple>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (802) 490-4400
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     STICKY FLOATING CALL BUTTON
+     ============================================ -->
+<a href="tel:+18024904400" class="floating-call" aria-label="Call Albert's Auto Diagnostics now at (802) 490-4400">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call Now
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Diagnostic scan readout (hero signature element) ---------- */
+  var scanData = [
+    { label: "Engine control module", status: "PASS", cls: "ok" },
+    { label: "Battery & charging system", status: "PASS", cls: "ok" },
+    { label: "Brake fluid level", status: "PASS", cls: "ok" },
+    { label: "Emissions readiness", status: "CHECK", cls: "warn" },
+    { label: "Diagnosis", status: "READY", cls: "ok" }
+  ];
+  var scanEl = document.getElementById("scanLines");
+  if (scanEl) {
+    scanData.forEach(function(row, i){
+      var line = document.createElement("div");
+      line.className = "scan-line";
+      line.style.animationDelay = (i * 0.5 + 0.3) + "s";
+      line.innerHTML = "<b>" + row.label + "</b><span class='" + row.cls + "'>" + row.status + "</span>";
+      scanEl.appendChild(line);
+    });
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("is-visible"); });
+  }
+
+  /* ---------- Animated counters ---------- */
+  var counters = document.querySelectorAll(".trust-num");
+  function animateCounter(el){
+    var target = parseFloat(el.getAttribute("data-count"));
+    var suffix = el.getAttribute("data-suffix") || "";
+    var isDecimal = target % 1 !== 0;
+    var duration = 1400;
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      var val = target * eased;
+      el.textContent = (isDecimal ? val.toFixed(1) : Math.floor(val).toLocaleString()) + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ("IntersectionObserver" in window && counters.length) {
+    var counterIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterIO.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(function(el){ counterIO.observe(el); });
+  }
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var btn = item.querySelector(".faq-question");
+    var answer = item.querySelector(".faq-answer");
+    btn.addEventListener("click", function(){
+      var isOpen = item.getAttribute("data-open") === "true";
+      document.querySelectorAll(".faq-item").forEach(function(other){
+        other.setAttribute("data-open", "false");
+        other.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+        other.querySelector(".faq-answer").style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.setAttribute("data-open", "true");
+        btn.setAttribute("aria-expanded", "true");
+        answer.style.maxHeight = answer.scrollHeight + "px";
+      }
+    });
+  });
+
+  /* ---------- Button ripple ---------- */
+  document.querySelectorAll("[data-ripple]").forEach(function(btn){
+    btn.addEventListener("click", function(e){
+      var rect = btn.getBoundingClientRect();
+      var ripple = document.createElement("span");
+      ripple.className = "ripple";
+      var size = Math.max(rect.width, rect.height);
+      ripple.style.width = ripple.style.height = size + "px";
+      ripple.style.left = (e.clientX - rect.left - size / 2) + "px";
+      ripple.style.top = (e.clientY - rect.top - size / 2) + "px";
+      btn.appendChild(ripple);
+      setTimeout(function(){ ripple.remove(); }, 650);
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
